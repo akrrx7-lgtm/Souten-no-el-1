@@ -109,7 +109,7 @@ function trackGameEvent(name, params) {
 }
 function recordPlayCount() {
     gaRunActive = true;
-    trackGameEvent('souten_el_play_start', {difficulty:difficulty});
+    trackGameEvent('souten_el_play_start', {difficulty:difficulty});;try{if(location.protocol==='https:'&&location.hostname==='akrrx7-lgtm.github.io'&&!window['ga-disable-G-PD1WJ5QZM0'])window.gtag('event','els_game_play',{send_to:gaMeasurementId,game_name:"蒼天のエル",game_id:"souten_el",game_category:"ミニゲーム",play_action:'start'})}catch(_){}
 }
 function recordPlayEnd(result) {
     if (!gaRunActive) return;
